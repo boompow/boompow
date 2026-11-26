@@ -22,6 +22,7 @@ Welcome to my GitHub profile!
 
 ---
 ### Latest Works
+- [Electra](https://electra-studio.vercel.app/)
 - [Horizon](https://horizon-imaging.vercel.app/)
 - [Monet](https://monet-gallery.vercel.app/)
 - [Flow](https://flow-real-estate-web.vercel.app/)
